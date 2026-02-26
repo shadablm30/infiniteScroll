@@ -1,0 +1,50 @@
+.post {
+    max-width: 700px;          /* Wide like Instagram desktop */
+    width: 100%;
+    margin: 20px auto;         /* Center horizontally */
+    background-color: #ffffff;
+    border: 1px solid #dbdbdb;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header Section */
+.post-header {
+    display: flex;
+    align-items: center;
+    padding: 14px 16px;
+    border-bottom: 1px solid #efefef;
+    gap: 12px;
+}
+
+.profile-photo {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid #ddd;
+}
+
+/* Title */
+.post-header h3 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* Post Body */
+.post-header p {
+    margin: 8px 0 0 54px;   /* Align text under username */
+    font-size: 14px;
+    line-height: 1.5;
+    color: #262626;
+}
+
+/* Hover Effect */
+.post:hover {
+    transform: translateY(-2px);
+    transition: 0.2s ease-in-out;
+}
